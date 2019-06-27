@@ -25,7 +25,7 @@ Mas nosso time de produto preparou esse [layout](https://www.figma.com/file/Dbpn
 
 - Organização do código;
 - Mensagens (em inglês) e mudanças nos commits;
-- Composição/reutilização de classes (DRY);
+- Composição/reutilização (DRY);
 - O motivo de ter escolhido a arquitetura e cada tech da stack;
 - **Como rodar sua aplicação 🚀**
 
