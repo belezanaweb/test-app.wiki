@@ -1,5 +1,3 @@
-# Teste de arquitetura (front-end)
-
 ### Esta é uma avaliação bem específica para arquitetura e boas práticas de desenvolvimento.
 
 O objetivo é conhecer um pouco a forma como você resolveria alguns problemas e a sua habilidade/experiência em criar e organizar um projeto em micro front-end.
