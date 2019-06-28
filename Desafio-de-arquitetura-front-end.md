@@ -37,4 +37,4 @@ Mas nosso time de produto preparou esse [layout](https://www.figma.com/file/Dbpn
 
 ## 4. Como enviar
 
-Ao finalizar o teste, submeta um pull request para o repositório que nosso time será notificado. Se tiver alguma observação, escreva no pull request.
+Nos envie o link do repositório (github/bitbucket) para o e-mail jobs@belezanaweb.com.br
